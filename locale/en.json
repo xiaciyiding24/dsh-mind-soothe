@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Mind soothe companion",
+    "description": "Adds a mind-soothe skill: a supportive emotional companion built on four evidence-based frameworks (CBT, positive psychology, MBSR, motivational interviewing) plus grief counseling, trauma-informed practice and stabilization techniques. It assesses 11 emotion types, 1-10 intensity, 10 CBT cognitive distortions and 8 psychological needs; responds with non-confrontational, reflective listening and six contextual fallback scripts; predicts the next 3-5 possible utterances from a seven-phase conversation model to prepare interventions; and moves through four stages (emotion labeling, cognitive restructuring, behavioral activation, meaning reconstruction). Four-tier crisis assessment for self-harm, suicide or harm-to-others immediately routes to the 12356 helpline and professional resources. Invoked when you say you are stressed, anxious, burned out, lonely, cannot sleep or just want to talk; it spends extra model requests and may run local Python 3.9+ standard-library assessment scripts. No API key is needed and no conversation text is uploaded to any service. It never diagnoses, prescribes medication, argues with you or replaces professional treatment; a banned-phrase list blocks preachy stock answers.",
+    "detail": "docs/DETAIL.md"
+  }
+}
