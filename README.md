@@ -1,6 +1,6 @@
 # dsh-mind-soothe
 
-**GitHub / GitHub**: [Star this repository / 点 Star](https://github.com/xiaciyiding24/dsh-mind-soothe/stargazers) · [Download release package / 下载插件包](https://github.com/xiaciyiding24/dsh-mind-soothe/releases/download/v0.1.0/dsh-mind-soothe-0.1.0.tgz) · [Release notes / 版本说明](https://github.com/xiaciyiding24/dsh-mind-soothe/releases/tag/v0.1.0)
+**Project links / 项目入口**: [Star this repository / 点 Star](https://github.com/xiaciyiding24/dsh-mind-soothe/stargazers) · [Download release package / 下载插件包](https://github.com/xiaciyiding24/dsh-mind-soothe/releases/download/v0.1.0/dsh-mind-soothe-0.1.0.tgz) · [Release notes / 版本说明](https://github.com/xiaciyiding24/dsh-mind-soothe/releases/tag/v0.1.0)
 
 
 Assesses emotional state with CBT, mindfulness, positive psychology and motivational interviewing, then runs a four-stage supportive conversation with four-tier crisis referral.
